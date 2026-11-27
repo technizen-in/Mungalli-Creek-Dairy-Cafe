@@ -1,0 +1,2031 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mungalli Creek Dairy Cafe | Millaa Millaa, QLD</title>
+
+<meta name="description" content="Mungalli Creek Dairy Cafe in Millaa Millaa, Queensland. Enjoy fresh local dairy, wholesome food, coffee and beautiful Tablelands views.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+    --green: #315b3b;
+    --green-dark: #203e29;
+    --green-light: #6f8e68;
+    --cream: #f7f3e9;
+    --cream-dark: #e8e0ce;
+    --yellow: #e5b84c;
+    --brown: #604936;
+    --dark: #253027;
+    --text: #30372f;
+    --muted: #6d756b;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "DM Sans", sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    display: block;
+    width: 100%;
+}
+
+.container {
+    width: min(1180px, 92%);
+    margin: auto;
+}
+
+
+/* ==============================
+   POPUP
+============================== */
+
+.website-popup {
+    position: fixed;
+    inset: 0;
+    background: rgba(18, 30, 21, .78);
+    backdrop-filter: blur(7px);
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.popup-card {
+    width: min(510px, 100%);
+    background: #fffdf7;
+    border-radius: 22px;
+    padding: 40px 30px;
+    text-align: center;
+    box-shadow: 0 25px 80px rgba(0,0,0,.3);
+    animation: popupIn .45s ease;
+}
+
+@keyframes popupIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px) scale(.96);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.popup-logo {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 18px;
+    background: var(--green);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Playfair Display", serif;
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.popup-card h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 28px;
+    color: var(--dark);
+    margin-bottom: 12px;
+}
+
+.popup-card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.popup-card strong {
+    color: var(--green);
+}
+
+.popup-card a {
+    color: var(--green);
+    font-weight: 700;
+}
+
+.popup-btn {
+    display: inline-flex;
+    margin-top: 10px;
+    padding: 13px 24px;
+    background: var(--green);
+    color: white !important;
+    border-radius: 8px;
+    font-weight: 700;
+}
+
+
+/* ==============================
+   HEADER
+============================== */
+
+header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 50;
+    color: white;
+}
+
+.navbar {
+    height: 84px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    width: 43px;
+    height: 43px;
+    border: 2px solid rgba(255,255,255,.8);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Playfair Display", serif;
+    font-weight: 700;
+    font-size: 21px;
+}
+
+.logo-text {
+    font-family: "Playfair Display", serif;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-links a {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: #f1ce77;
+}
+
+.nav-cta {
+    padding: 11px 18px;
+    background: white;
+    color: var(--green-dark) !important;
+    border-radius: 7px;
+}
+
+
+/* ==============================
+   HERO
+============================== */
+
+.hero {
+    min-height: 800px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    color: white;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(27,49,32,.92),
+            rgba(27,49,32,.66),
+            rgba(27,49,32,.25)
+        ),
+        url("https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=1900&q=85")
+        center/cover;
+}
+
+.hero-content {
+    max-width: 760px;
+    padding-top: 80px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-tag {
+    display: inline-flex;
+    border: 1px solid rgba(255,255,255,.45);
+    padding: 8px 15px;
+    border-radius: 50px;
+    text-transform: uppercase;
+    letter-spacing: 1.7px;
+    font-size: 11px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(46px, 7vw, 82px);
+    line-height: 1.02;
+    margin-bottom: 24px;
+}
+
+.hero h1 span {
+    color: #efcb69;
+}
+
+.hero p {
+    max-width: 650px;
+    color: rgba(255,255,255,.87);
+    font-size: 18px;
+    line-height: 1.75;
+    margin-bottom: 32px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.hero-btn {
+    padding: 14px 22px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.hero-primary {
+    background: white;
+    color: var(--green-dark);
+}
+
+.hero-secondary {
+    border: 1px solid rgba(255,255,255,.5);
+    background: rgba(255,255,255,.08);
+    color: white;
+}
+
+
+/* ==============================
+   INTRO
+============================== */
+
+.intro {
+    padding: 105px 0;
+}
+
+.intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.section-label {
+    display: inline-block;
+    color: var(--green);
+    text-transform: uppercase;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 800;
+    margin-bottom: 13px;
+}
+
+.section-title {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(35px, 5vw, 55px);
+    line-height: 1.1;
+    margin-bottom: 20px;
+    color: var(--dark);
+}
+
+.intro-text p {
+    color: var(--muted);
+    margin-bottom: 18px;
+}
+
+.intro-image {
+    height: 500px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: -18px 18px 0 var(--cream-dark);
+}
+
+
+/* ==============================
+   DAIRY FEATURE
+============================== */
+
+.dairy-feature {
+    background: var(--green);
+    color: white;
+    padding: 105px 0;
+}
+
+.dairy-grid {
+    display: grid;
+    grid-template-columns: 1.05fr .95fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.dairy-image {
+    height: 510px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+.dairy-content .section-title {
+    color: white;
+}
+
+.dairy-content p {
+    color: #d8e0d6;
+    margin-bottom: 18px;
+}
+
+.dairy-highlight {
+    margin-top: 30px;
+    padding: 20px;
+    border-left: 3px solid var(--yellow);
+    background: rgba(255,255,255,.07);
+    color: #e5eadf;
+}
+
+
+/* ==============================
+   CAFE MENU
+============================== */
+
+.menu {
+    padding: 105px 0;
+    background: #fffdf7;
+}
+
+.section-heading {
+    max-width: 720px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.section-heading p {
+    color: var(--muted);
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 23px;
+}
+
+.menu-card {
+    overflow: hidden;
+    background: white;
+    border: 1px solid #e7dfcf;
+    border-radius: 15px;
+    transition: .3s ease;
+}
+
+.menu-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(43,57,42,.1);
+}
+
+.menu-card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.menu-card-content {
+    padding: 23px;
+}
+
+.menu-card-content h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.menu-card-content p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+
+/* ==============================
+   EXPERIENCE
+============================== */
+
+.experience {
+    padding: 105px 0;
+    background: var(--cream-dark);
+}
+
+.experience-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 50px;
+}
+
+.experience-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.experience-card {
+    background: rgba(255,255,255,.7);
+    padding: 28px 22px;
+    border-radius: 14px;
+    text-align: center;
+    border: 1px solid rgba(70,80,60,.08);
+}
+
+.experience-icon {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    background: var(--green);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 16px;
+    font-size: 23px;
+}
+
+.experience-card h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 21px;
+    margin-bottom: 7px;
+}
+
+.experience-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+
+/* ==============================
+   TABLELANDS
+============================== */
+
+.tablelands {
+    padding: 105px 0;
+}
+
+.tablelands-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.place-card {
+    position: relative;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 16px;
+}
+
+.place-card img {
+    height: 100%;
+    object-fit: cover;
+    transition: .4s ease;
+}
+
+.place-card:hover img {
+    transform: scale(1.07);
+}
+
+.place-overlay {
+    position: absolute;
+    inset: auto 0 0;
+    padding: 25px;
+    color: white;
+    background: linear-gradient(
+        transparent,
+        rgba(20,32,22,.9)
+    );
+}
+
+.place-overlay h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 23px;
+}
+
+
+/* ==============================
+   CTA
+============================== */
+
+.cta {
+    padding: 100px 20px;
+    text-align: center;
+    color: white;
+
+    background:
+        linear-gradient(
+            rgba(49,91,59,.91),
+            rgba(49,91,59,.91)
+        ),
+        url("https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=1800&q=85")
+        center/cover;
+}
+
+.cta h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(38px, 6vw, 62px);
+    margin-bottom: 15px;
+}
+
+.cta p {
+    max-width: 650px;
+    margin: 0 auto 28px;
+    color: rgba(255,255,255,.86);
+}
+
+.cta-btn {
+    display: inline-flex;
+    padding: 14px 25px;
+    border-radius: 8px;
+    background: white;
+    color: var(--green-dark);
+    font-weight: 800;
+}
+
+
+/* ==============================
+   CONTACT
+============================== */
+
+.contact {
+    padding: 105px 0;
+    background: #fffdf7;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: .85fr 1.15fr;
+    gap: 45px;
+}
+
+.contact-info {
+    display: grid;
+    gap: 16px;
+}
+
+.contact-item {
+    padding: 20px;
+    background: white;
+    border: 1px solid #e7dfcf;
+    border-radius: 12px;
+}
+
+.contact-item small {
+    display: block;
+    color: var(--green);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.contact-item p {
+    font-size: 14px;
+}
+
+.contact-item a {
+    color: var(--green);
+    font-weight: 700;
+}
+
+.map-container {
+    min-height: 460px;
+    border-radius: 17px;
+    overflow: hidden;
+    border: 1px solid #ded5c5;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 460px;
+    border: 0;
+}
+
+
+/* ==============================
+   TECHNIZEN PROMO
+============================== */
+
+.technizen-promo {
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #111827, #1f2937);
+    color: #ffffff;
+    text-align: center;
+}
+
+.promo-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.promo-label {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+    opacity: .75;
+}
+
+.promo-container h2 {
+    margin: 0 0 12px;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(36px, 6vw, 58px);
+    line-height: 1.1;
+}
+
+.promo-heading {
+    margin: 0 auto 18px;
+    font-size: clamp(20px, 3vw, 29px);
+    font-weight: 600;
+}
+
+.promo-description {
+    max-width: 700px;
+    margin: 0 auto 28px;
+    color: #d1d5db;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.promo-price {
+    margin: 28px auto 10px;
+    font-size: 20px;
+}
+
+.promo-price strong {
+    display: block;
+    font-size: 25px;
+}
+
+.promo-price span {
+    display: block;
+    margin-top: 5px;
+    color: #d1d5db;
+    font-size: 14px;
+}
+
+.promo-renewal {
+    display: inline-block;
+    margin: 10px 0 35px;
+    padding: 8px 16px;
+    border-radius: 50px;
+    background: rgba(255,255,255,.1);
+    font-size: 14px;
+}
+
+.promo-benefits {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px 25px;
+    max-width: 650px;
+    margin: 0 auto 40px;
+    text-align: left;
+}
+
+.promo-benefits div {
+    padding: 12px 15px;
+    border-radius: 10px;
+    background: rgba(255,255,255,.06);
+    color: #e5e7eb;
+    font-size: 14px;
+}
+
+.promo-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.promo-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 50px;
+    padding: 0 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
+    transition: .25s ease;
+}
+
+.promo-btn:hover {
+    transform: translateY(-2px);
+}
+
+.whatsapp-btn {
+    background: #25D366;
+    color: #ffffff;
+}
+
+.template-btn {
+    background: #ffffff;
+    color: #111827;
+}
+
+.browse-btn {
+    border: 1px solid rgba(255,255,255,.35);
+    background: transparent;
+    color: #ffffff;
+}
+
+.browse-btn:hover {
+    background: rgba(255,255,255,.1);
+}
+
+.promo-note {
+    margin: 28px auto 0;
+    color: #9ca3af;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/* ==============================
+   FOOTER
+============================== */
+
+footer {
+    background: #172119;
+    color: #d2dbd1;
+    padding: 55px 0 0;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1fr;
+    gap: 40px;
+    padding-bottom: 45px;
+}
+
+.footer-brand h3 {
+    font-family: "Playfair Display", serif;
+    color: white;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.footer-brand p {
+    color: #98a398;
+    font-size: 14px;
+    max-width: 390px;
+}
+
+.footer-column h4 {
+    color: white;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.footer-column p,
+.footer-column a {
+    display: block;
+    color: #98a398;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.footer-column a:hover {
+    color: white;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,.1);
+    padding: 24px 20px;
+    text-align: center;
+    color: #7f8b80;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.footer-bottom a {
+    color: #e4c36f;
+    font-weight: 700;
+}
+
+
+/* ==============================
+   FLOATING WHATSAPP
+============================== */
+
+.floating-whatsapp {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background: #25D366;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    box-shadow: 0 8px 25px rgba(0,0,0,.22);
+    transition: .25s ease;
+}
+
+.floating-whatsapp:hover {
+    transform: scale(1.08);
+}
+
+.floating-whatsapp svg {
+    width: 28px;
+    height: 28px;
+}
+
+
+/* ==============================
+   RESPONSIVE
+============================== */
+
+@media (max-width: 950px) {
+
+    .nav-links {
+        display: none;
+    }
+
+    .intro-grid,
+    .dairy-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .experience-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .tablelands-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .hero {
+        min-height: 700px;
+    }
+
+    .hero h1 {
+        font-size: 50px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-btn {
+        text-align: center;
+    }
+
+    .intro,
+    .dairy-feature,
+    .menu,
+    .experience,
+    .tablelands,
+    .contact {
+        padding: 70px 0;
+    }
+
+    .intro-image,
+    .dairy-image {
+        height: 360px;
+    }
+
+    .menu-grid,
+    .experience-grid,
+    .tablelands-grid,
+    .promo-benefits {
+        grid-template-columns: 1fr;
+    }
+
+    .promo-buttons {
+        flex-direction: column;
+    }
+
+    .promo-btn {
+        width: 100%;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .floating-whatsapp {
+        right: 16px;
+        bottom: 16px;
+        width: 54px;
+        height: 54px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+
+<!-- =====================================
+     TECHNIZEN POPUP
+====================================== -->
+
+<div class="website-popup" id="websitePopup">
+
+    <div class="popup-card">
+
+        <div class="popup-logo">T</div>
+
+        <h3>Sample Website Concept</h3>
+
+        <p>
+            This website is a
+            <strong>sample website concept developed by
+            Technizen Solutions</strong>.
+        </p>
+
+        <p>
+            All rights reserved to Technizen Solutions.
+            Want a professional website like this for your business?
+        </p>
+
+        <p>
+            Visit
+            <a href="https://technizen.com.au/" target="_blank">
+                technizen.com.au
+            </a>
+            or explore our website offers.
+        </p>
+
+        <p>
+            WhatsApp:
+            <strong>+61 3 4236 1236</strong>
+        </p>
+
+        <a href="https://technizen.com.au/promo"
+           target="_blank"
+           class="popup-btn">
+            View Website Offers
+        </a>
+
+        <br>
+
+        <button
+            onclick="closePopup()"
+            style="
+                margin-top:15px;
+                border:0;
+                background:none;
+                color:#657065;
+                font-weight:600;
+                cursor:pointer;">
+            Continue to Website
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- =====================================
+     HEADER
+====================================== -->
+
+<header>
+
+    <div class="container navbar">
+
+        <a href="#" class="logo">
+
+            <div class="logo-icon">
+                M
+            </div>
+
+            <div class="logo-text">
+                Mungalli Creek Dairy Cafe
+            </div>
+
+        </a>
+
+
+        <nav class="nav-links">
+
+            <a href="#about">About</a>
+
+            <a href="#dairy">Our Dairy</a>
+
+            <a href="#menu">Cafe</a>
+
+            <a href="#experience">Experience</a>
+
+            <a href="#contact">Contact</a>
+
+            <a href="#contact" class="nav-cta">
+                Find Us
+            </a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+<!-- =====================================
+     HERO
+====================================== -->
+
+<section class="hero">
+
+    <div class="container">
+
+        <div class="hero-content">
+
+            <div class="hero-tag">
+                Mungalli · Atherton Tablelands
+            </div>
+
+            <h1>
+                Fresh From<br>
+                The Farm.<br>
+                <span>Made With Heart.</span>
+            </h1>
+
+            <p>
+                Welcome to Mungalli Creek Dairy Cafe — a relaxed
+                country cafe surrounded by the beautiful landscapes
+                of the Atherton Tablelands.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#menu"
+                   class="hero-btn hero-primary">
+                    Explore The Cafe
+                </a>
+
+                <a href="#contact"
+                   class="hero-btn hero-secondary">
+                    Plan Your Visit
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     ABOUT
+====================================== -->
+
+<section class="intro" id="about">
+
+    <div class="container intro-grid">
+
+        <div class="intro-text">
+
+            <span class="section-label">
+                Welcome To Mungalli
+            </span>
+
+            <h2 class="section-title">
+                A taste of the Tablelands, surrounded by nature.
+            </h2>
+
+            <p>
+                Mungalli Creek Dairy Cafe is a destination for people
+                who appreciate good food, fresh dairy and the simple
+                pleasures of country life.
+            </p>
+
+            <p>
+                Located on Brooks Road near Millaa Millaa, the cafe
+                offers a peaceful place to stop, relax and enjoy the
+                beautiful rural surroundings.
+            </p>
+
+            <p>
+                Whether you're travelling through the Tablelands or
+                looking for a memorable local cafe experience,
+                Mungalli is a place worth discovering.
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <img
+                class="intro-image"
+                src="https://images.unsplash.com/photo-1500076656116-558758c991c1?auto=format&fit=crop&w=1200&q=85"
+                alt="Green Australian countryside">
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     DAIRY FEATURE
+====================================== -->
+
+<section class="dairy-feature" id="dairy">
+
+    <div class="container dairy-grid">
+
+        <div>
+
+            <img
+                class="dairy-image"
+                src="https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=1200&q=85"
+                alt="Fresh dairy products">
+
+        </div>
+
+
+        <div class="dairy-content">
+
+            <span class="section-label"
+                  style="color:#efc969;">
+                From Farm To Table
+            </span>
+
+            <h2 class="section-title">
+                Fresh dairy is at the heart of Mungalli.
+            </h2>
+
+            <p>
+                Surrounded by rich Tablelands countryside, Mungalli
+                represents the best of a relaxed farm-to-cafe
+                experience.
+            </p>
+
+            <p>
+                Enjoy the taste of local dairy and wholesome food
+                while taking in the peaceful atmosphere of the
+                Queensland highlands.
+            </p>
+
+            <div class="dairy-highlight">
+
+                <strong>
+                    Fresh ingredients. Country surroundings.
+                    A genuine Tablelands experience.
+                </strong>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     CAFE MENU
+====================================== -->
+
+<section class="menu" id="menu">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-label">
+                At The Cafe
+            </span>
+
+            <h2 class="section-title">
+                Something delicious for every stop.
+            </h2>
+
+            <p>
+                From a relaxed morning coffee to a satisfying meal,
+                make your visit part of your Tablelands adventure.
+            </p>
+
+        </div>
+
+
+        <div class="menu-grid">
+
+
+            <article class="menu-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=85"
+                    alt="Fresh coffee">
+
+                <div class="menu-card-content">
+
+                    <h3>
+                        Fresh Coffee
+                    </h3>
+
+                    <p>
+                        A freshly prepared coffee is the perfect
+                        companion for a peaceful Tablelands morning.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="menu-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=85"
+                    alt="Breakfast">
+
+                <div class="menu-card-content">
+
+                    <h3>
+                        Breakfast
+                    </h3>
+
+                    <p>
+                        Start your day with wholesome breakfast
+                        favourites and fresh local flavours.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="menu-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85"
+                    alt="Fresh cafe food">
+
+                <div class="menu-card-content">
+
+                    <h3>
+                        Cafe Favourites
+                    </h3>
+
+                    <p>
+                        Relaxed cafe meals made for hungry travellers
+                        and local visitors.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="menu-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=900&q=85"
+                    alt="Milk and dairy">
+
+                <div class="menu-card-content">
+
+                    <h3>
+                        Fresh Dairy
+                    </h3>
+
+                    <p>
+                        Discover the taste of fresh dairy from the
+                        Tablelands countryside.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="menu-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=900&q=85"
+                    alt="Sweet treat">
+
+                <div class="menu-card-content">
+
+                    <h3>
+                        Sweet Treats
+                    </h3>
+
+                    <p>
+                        Something sweet to enjoy with your coffee
+                        or as a little reward after your meal.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="menu-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=85"
+                    alt="Takeaway coffee">
+
+                <div class="menu-card-content">
+
+                    <h3>
+                        Takeaway
+                    </h3>
+
+                    <p>
+                        Pick up something delicious before continuing
+                        your Tablelands journey.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     EXPERIENCE
+====================================== -->
+
+<section class="experience" id="experience">
+
+    <div class="container">
+
+        <div class="experience-heading">
+
+            <span class="section-label">
+                Why Stop At Mungalli?
+            </span>
+
+            <h2 class="section-title">
+                More than just a cafe stop.
+            </h2>
+
+        </div>
+
+
+        <div class="experience-grid">
+
+
+            <div class="experience-card">
+
+                <div class="experience-icon">
+                    ☕
+                </div>
+
+                <h3>
+                    Great Coffee
+                </h3>
+
+                <p>
+                    Take a break with a freshly prepared cup.
+                </p>
+
+            </div>
+
+
+            <div class="experience-card">
+
+                <div class="experience-icon">
+                    🥛
+                </div>
+
+                <h3>
+                    Local Dairy
+                </h3>
+
+                <p>
+                    Experience the taste of fresh Tablelands dairy.
+                </p>
+
+            </div>
+
+
+            <div class="experience-card">
+
+                <div class="experience-icon">
+                    🌿
+                </div>
+
+                <h3>
+                    Country Setting
+                </h3>
+
+                <p>
+                    Enjoy a peaceful rural environment away from
+                    the busy city.
+                </p>
+
+            </div>
+
+
+            <div class="experience-card">
+
+                <div class="experience-icon">
+                    🚗
+                </div>
+
+                <h3>
+                    Worth The Drive
+                </h3>
+
+                <p>
+                    Make Mungalli part of your next Tablelands trip.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     TABLELANDS
+====================================== -->
+
+<section class="tablelands">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-label">
+                Explore The Region
+            </span>
+
+            <h2 class="section-title">
+                Discover the beauty around Mungalli.
+            </h2>
+
+            <p>
+                Located in the Atherton Tablelands, Mungalli is
+                surrounded by lush countryside, rainforest and
+                spectacular natural scenery.
+            </p>
+
+        </div>
+
+
+        <div class="tablelands-grid">
+
+
+            <div class="place-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1000&q=85"
+                    alt="Rainforest">
+
+                <div class="place-overlay">
+
+                    <h3>
+                        Rainforest Country
+                    </h3>
+
+                </div>
+
+            </div>
+
+
+            <div class="place-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=85"
+                    alt="Mountain landscape">
+
+                <div class="place-overlay">
+
+                    <h3>
+                        Tablelands Views
+                    </h3>
+
+                </div>
+
+            </div>
+
+
+            <div class="place-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1433086966358-54859d0ed716?auto=format&fit=crop&w=1000&q=85"
+                    alt="Waterfall">
+
+                <div class="place-overlay">
+
+                    <h3>
+                        Waterfalls
+                    </h3>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     CTA
+====================================== -->
+
+<section class="cta">
+
+    <div class="container">
+
+        <h2>
+            Make Mungalli part of your journey.
+        </h2>
+
+        <p>
+            Come for the country setting, stay for the food,
+            coffee and fresh dairy experience.
+        </p>
+
+        <a
+            href="https://www.google.com/maps/place/Mungalli+Creek+Dairy+Cafe/@-17.5420416,145.6789305,15.75z/data=!4m15!1m8!3m7!1s0x6978b035df3d079b:0x400eef17f207680!2sMungalli+QLD+4886,+Australia!3b1!8m2!3d-17.5464828!4d145.6973294!16s%2Fg%2F1tf0qr92!3m5!1s0x697866afce3a564d:0xfb505bacb0f134db!8m2!3d-17.5410861!4d145.6867828!16s%2Fg%2F1tdh3_8f?authuser=0&entry=ttu&g_ep=EgoyMDI2MDIyNC4wIKXMDSoASAFQAw%3D%3D"
+            target="_blank"
+            class="cta-btn">
+            Get Directions
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     CONTACT
+====================================== -->
+
+<section class="contact" id="contact">
+
+    <div class="container contact-grid">
+
+
+        <div>
+
+            <span class="section-label">
+                Visit Mungalli
+            </span>
+
+            <h2 class="section-title">
+                Come and experience it for yourself.
+            </h2>
+
+
+            <div class="contact-info">
+
+
+                <div class="contact-item">
+
+                    <small>
+                        Address
+                    </small>
+
+                    <p>
+                        254 Brooks Rd,<br>
+                        Millaa Millaa QLD 4886,<br>
+                        Australia
+                    </p>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <small>
+                        Phone
+                    </small>
+
+                    <p>
+                        <a href="tel:+61740972232">
+                            +61 7 4097 2232
+                        </a>
+                    </p>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <small>
+                        Email
+                    </small>
+
+                    <p>
+                        <a href="mailto:info@mungallicreekdairy.com.au">
+                            info@mungallicreekdairy.com.au
+                        </a>
+                    </p>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <small>
+                        Facebook
+                    </small>
+
+                    <p>
+
+                        <a
+                            href="https://www.facebook.com/mungallicreek#"
+                            target="_blank">
+
+                            Follow Mungalli Creek Dairy →
+
+                        </a>
+
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+        <div class="map-container">
+
+            <iframe
+                src="https://www.google.com/maps?q=Mungalli%20Creek%20Dairy%20Cafe%2C%20254%20Brooks%20Rd%2C%20Millaa%20Millaa%20QLD%204886&output=embed"
+                loading="lazy"
+                allowfullscreen>
+            </iframe>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     TECHNIZEN PROMOTION
+====================================== -->
+
+<section class="technizen-promo" id="build-website">
+
+    <div class="promo-container">
+
+        <span class="promo-label">
+            WEBSITE FOR YOUR BUSINESS
+        </span>
+
+
+        <h2>
+            LOVE THIS WEBSITE?
+        </h2>
+
+
+        <p class="promo-heading">
+            We Can Build A Similar Or Even Better Website For You.
+        </p>
+
+
+        <p class="promo-description">
+            Get your own professional website with a custom domain like
+            <strong>yourbusiness.com.au</strong> and start building your
+            online presence today.
+        </p>
+
+
+        <div class="promo-price">
+
+            <strong>
+                Single page website starting A$299
+            </strong>
+
+            <span>
+                for the first year
+            </span>
+
+        </div>
+
+
+        <div class="promo-renewal">
+
+            Renewal <strong>60% OFF</strong>
+
+        </div>
+
+
+        <div class="promo-benefits">
+
+            <div>
+                ✓ Own Domain
+            </div>
+
+            <div>
+                ✓ Brand Protection
+            </div>
+
+            <div>
+                ✓ 24×7 Online Availability
+            </div>
+
+            <div>
+                ✓ Booking & Enquiry Management
+            </div>
+
+            <div>
+                ✓ Better Online Visibility
+            </div>
+
+            <div>
+                ✓ Mobile-Friendly Design
+            </div>
+
+            <div>
+                ✓ More Customer Enquiries
+            </div>
+
+            <div>
+                ✓ Professional Business Presence
+            </div>
+
+        </div>
+
+
+        <!-- THREE TECHNIZEN BUTTONS -->
+
+        <div class="promo-buttons">
+
+
+            <!-- BUILD MY WEBSITE -->
+
+            <a
+                href="https://wa.me/61342361236"
+                class="promo-btn whatsapp-btn"
+                target="_blank">
+
+                BUILD MY WEBSITE
+
+            </a>
+
+
+            <!-- GET THIS TEMPLATE -->
+
+            <a
+                href="https://technizen.com.au/pay299"
+                class="promo-btn template-btn"
+                target="_blank">
+
+                Get this template
+
+            </a>
+
+
+            <!-- BROWSE OTHER TEMPLATES -->
+
+            <a
+                href="https://technizen.com.au/promo"
+                class="promo-btn browse-btn"
+                target="_blank">
+
+                Browse other templates
+
+            </a>
+
+
+        </div>
+
+
+        <p class="promo-note">
+
+            Have a different idea? We can create a completely custom
+            website tailored to your business.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     FOOTER
+====================================== -->
+
+<footer>
+
+    <div class="container footer-grid">
+
+
+        <div class="footer-brand">
+
+            <h3>
+                Mungalli Creek Dairy Cafe
+            </h3>
+
+            <p>
+                A relaxed country cafe experience in the beautiful
+                Atherton Tablelands of Queensland.
+            </p>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>
+                Explore
+            </h4>
+
+            <a href="#about">
+                About
+            </a>
+
+            <a href="#dairy">
+                Our Dairy
+            </a>
+
+            <a href="#menu">
+                Cafe
+            </a>
+
+            <a href="#experience">
+                Experience
+            </a>
+
+            <a href="#contact">
+                Contact
+            </a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>
+                Contact
+            </h4>
+
+            <p>
+                254 Brooks Rd,
+                Millaa Millaa QLD 4886
+            </p>
+
+            <a href="tel:+61740972232">
+                +61 7 4097 2232
+            </a>
+
+            <a href="mailto:info@mungallicreekdairy.com.au">
+                info@mungallicreekdairy.com.au
+            </a>
+
+            <a
+                href="https://www.facebook.com/mungallicreek#"
+                target="_blank">
+
+                Facebook
+
+            </a>
+
+        </div>
+
+
+    </div>
+
+
+    <div class="footer-bottom" id="r5i6yl">
+
+        This sample website was developed by
+        <a href="https://technizen.in/">
+            Technizen Solutions
+        </a>.
+
+        <br><br>
+
+        Want a website like this for your business?
+        Contact Technizen Solutions.
+
+        <br><br>
+
+        © 2026 Technizen Solutions · Sample Website Concept
+
+    </div>
+
+</footer>
+
+
+<!-- =====================================
+     FLOATING WHATSAPP
+====================================== -->
+
+<a
+    href="https://wa.me/61342361236"
+    class="floating-whatsapp"
+    target="_blank"
+    aria-label="Contact Technizen Solutions on WhatsApp">
+
+    <svg
+        viewBox="0 0 24 24"
+        fill="currentColor"
+        xmlns="http://www.w3.org/2000/svg">
+
+        <path d="M20.52 3.48A11.82 11.82 0 0012.04 0C5.5 0 .18 5.32.18 11.86c0 2.09.55 4.13 1.6 5.92L.1 24l6.36-1.67a11.83 11.83 0 005.57 1.42h.01c6.54 0 11.86-5.32 11.86-11.86 0-3.17-1.23-6.14-3.38-8.41zM12.04 21.7h-.01a9.82 9.82 0 01-5.01-1.37l-.36-.21-3.77.99 1.01-3.68-.23-.38a9.82 9.82 0 01-1.51-5.19C2.16 6.43 6.59 2 12.04 2a9.77 9.77 0 016.95 2.88 9.78 9.78 0 012.88 6.96c0 5.45-4.43 9.86-9.83 9.86zm5.4-7.39c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.03 1.01-1.03 2.46s1.06 2.86 1.21 3.06c.15.2 2.09 3.19 5.07 4.47.71.31 1.26.5 1.69.64.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.69.25-1.28.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+
+    </svg>
+
+</a>
+
+
+<script>
+
+function closePopup() {
+    document.getElementById("websitePopup").style.display = "none";
+}
+
+window.addEventListener("load", function() {
+    document.getElementById("websitePopup").style.display = "flex";
+});
+
+</script>
+
+</body>
+</html>
